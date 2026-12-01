@@ -219,9 +219,9 @@
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.1.8",
+      "version": "99.1.9",
       "title": "仪表地图（新基线精简整合测试）",
-      "description": "油耗行程保留原厂风格；媒体卡新增真实封面、歌曲歌手及封面配色背景。",
+      "description": "七页右卡：行程、油耗、挡位驾驶模式、胎压胎温、G值、扭矩计算功率、媒体封面；原厂卡优先。",
       "build": "unit",
       "mguHmi": [
         "ID7"
@@ -232,10 +232,10 @@
         "cluster-render": "99.1.6"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.1.8.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.1.8/robertn_waze_cluster@99.1.8.tgz",
-        "size": 13149736,
-        "sha256": "d9f6b519f96e7b65cb232b2459ce8ca0f83263e289d880f4ede4cb86d9691022"
+        "name": "robertn_waze_cluster@99.1.9.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.1.9/robertn_waze_cluster@99.1.9.tgz",
+        "size": 13153572,
+        "sha256": "6afb7ccb2536dcd7733540b024c11035168f2c757c5742a65fadcc93493a68e7"
       }
     }
   ]
