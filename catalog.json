@@ -219,9 +219,9 @@
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.1.6",
+      "version": "99.1.7",
       "title": "仪表地图（新基线精简整合测试）",
-      "description": "全屏预留原厂LOGO区域；原厂currentRoad写入测试，无自绘路名图层。",
+      "description": "原厂风格右侧油耗行程/媒体卡自动避让实验；原厂右卡显示或状态未知时不显示。",
       "build": "unit",
       "mguHmi": [
         "ID7"
@@ -232,10 +232,10 @@
         "cluster-render": "99.1.6"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.1.6.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.1.6/robertn_waze_cluster%4099.1.6.tgz",
-        "size": 13126832,
-        "sha256": "037d316121c65cffb83c39c5f599806c5fc1e4ff18c657f13b94b418c68bf834"
+        "name": "robertn_waze_cluster@99.1.7.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.1.7/robertn_waze_cluster@99.1.7.tgz",
+        "size": 13129748,
+        "sha256": "7c0dd29f4a603a7017548b5017e15ac89735a25dff083462f283a41c9ea994ea"
       }
     }
   ]
