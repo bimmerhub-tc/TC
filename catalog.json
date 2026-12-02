@@ -219,9 +219,9 @@
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.2.4",
+      "version": "99.2.6",
       "title": "仪表地图（新基线精简整合测试）",
-      "description": "修正全屏请求源区域超出仪表地图槽位。",
+      "description": "中区导航时在仪表底部绘制当前道路或即将进入的道路，基于 99.1.5。",
       "build": "unit",
       "mguHmi": [
         "ID7"
@@ -232,10 +232,10 @@
         "cluster-render": "99.2.1"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.2.4.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.4/robertn_waze_cluster@99.2.4.tgz",
-        "size": 13156749,
-        "sha256": "81d69164ac2b2cebbb13c27cac54c1fd690aa0fa087062418c1eaea08a904d4a"
+        "name": "robertn_waze_cluster@99.2.6.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.6/robertn_waze_cluster@99.2.6.tgz",
+        "size": 13225564,
+        "sha256": "00813e5c69dea885fe4a5e95e9d2672c2182e632e081dbe04beb3f5810e55e98"
       }
     }
   ]
