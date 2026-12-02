@@ -219,7 +219,7 @@
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.2.6",
+      "version": "99.2.7",
       "title": "仪表地图（新基线精简整合测试）",
       "description": "中区导航时在仪表底部绘制当前道路或即将进入的道路，基于 99.1.5。",
       "build": "unit",
@@ -232,10 +232,10 @@
         "cluster-render": "99.2.1"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.2.6.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.6/robertn_waze_cluster@99.2.6.tgz",
-        "size": 13225564,
-        "sha256": "00813e5c69dea885fe4a5e95e9d2672c2182e632e081dbe04beb3f5810e55e98"
+        "name": "robertn_waze_cluster@99.2.7.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.7/robertn_waze_cluster@99.2.7.tgz",
+        "size": 13225687,
+        "sha256": "06ef4f8bf9679ab48b7d69ae9b344d2133da47ba349c0076757014cdde2f3d71"
       }
     }
   ]
