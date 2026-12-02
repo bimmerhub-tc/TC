@@ -219,9 +219,9 @@
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.2.3",
+      "version": "99.2.4",
       "title": "仪表地图（新基线精简整合测试）",
-      "description": "修复稳定导航时大屏和路名退出，调整原厂右卡优先判断。",
+      "description": "修正全屏请求源区域超出仪表地图槽位。",
       "build": "unit",
       "mguHmi": [
         "ID7"
@@ -232,10 +232,10 @@
         "cluster-render": "99.2.1"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.2.3.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.3/robertn_waze_cluster@99.2.3.tgz",
-        "size": 13156759,
-        "sha256": "3ab36fd374d2eda57e538f905d9641c216589ecc3d0ac59a0b3c15c1036b0010"
+        "name": "robertn_waze_cluster@99.2.4.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.4/robertn_waze_cluster@99.2.4.tgz",
+        "size": 13156749,
+        "sha256": "81d69164ac2b2cebbb13c27cac54c1fd690aa0fa087062418c1eaea08a904d4a"
       }
     }
   ]
