@@ -198,9 +198,9 @@
     {
       "id": "cluster-render",
       "kind": "tool",
-      "version": "99.1.6",
+      "version": "99.2.1",
       "title": "仪表渲染器（原作者新基线）",
-      "description": "1312x576配套测试版",
+      "description": "全屏裁剪着色器不可用时拒绝宿主，避免退回未裁剪矩形。",
       "requires": {
         "mgu-deploy": "0.4.0"
       },
@@ -210,18 +210,18 @@
       ],
       "uninstallable": true,
       "artifact": {
-        "name": "cluster-render@99.1.6.tgz",
-        "size": 1295285,
-        "sha256": "f55ea2531fafc57c4322f54c83a4e39179b2f5627fc7c5e5e61c47ac51dfb6c6",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.1.6/cluster-render%4099.1.6.tgz"
+        "name": "cluster-render@99.2.1.tgz",
+        "size": 1295824,
+        "sha256": "5aafe238ed24906b3b3ca5671d4aa483d5ab3ad3fb69b5cce691e1770cdefe00",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.1/cluster-render%4099.2.1.tgz"
       }
     },
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.2.0",
+      "version": "99.2.1",
       "title": "仪表地图（新基线精简整合测试）",
-      "description": "精简五行主菜单，更多设置与右卡子页，直接选择卡片比例，右卡设置保存。",
+      "description": "导航卡片异常恢复、后台状态重试、切歌封面及有界异步解码修复。",
       "build": "unit",
       "mguHmi": [
         "ID7"
@@ -229,13 +229,13 @@
       "uninstallable": true,
       "requires": {
         "waze-on-cluster": "99.1.6",
-        "cluster-render": "99.1.6"
+        "cluster-render": "99.2.1"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.2.0.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.0/robertn_waze_cluster@99.2.0.tgz",
-        "size": 13155477,
-        "sha256": "1cc2a6f7913b1411c3836561df2c8003cf3b5fb73794e2a9edf277aff1d278b6"
+        "name": "robertn_waze_cluster@99.2.1.tgz",
+        "size": 13156875,
+        "sha256": "269dec1d2d53513256f1eb2d51bfac27d5c63e751a7a6e9b000affc948f82c00",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.1/robertn_waze_cluster%4099.2.1.tgz"
       }
     }
   ]
