@@ -219,9 +219,9 @@
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.2.2",
+      "version": "99.2.3",
       "title": "仪表地图（新基线精简整合测试）",
-      "description": "精简五行主菜单，更多设置与右卡子页，直接选择卡片比例，右卡设置保存。",
+      "description": "修复稳定导航时大屏和路名退出，调整原厂右卡优先判断。",
       "build": "unit",
       "mguHmi": [
         "ID7"
@@ -232,10 +232,10 @@
         "cluster-render": "99.2.1"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.2.2.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.2/robertn_waze_cluster@99.2.2.tgz",
-        "size": 13156883,
-        "sha256": "af65fba81ab10ff7188554fa9bea27f4423d456d4263095714810b608c61d2ef"
+        "name": "robertn_waze_cluster@99.2.3.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.3/robertn_waze_cluster@99.2.3.tgz",
+        "size": 13156759,
+        "sha256": "3ab36fd374d2eda57e538f905d9641c216589ecc3d0ac59a0b3c15c1036b0010"
       }
     }
   ]
