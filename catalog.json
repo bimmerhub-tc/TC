@@ -219,9 +219,9 @@
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.2.7",
+      "version": "99.2.8",
       "title": "仪表地图（新基线精简整合测试）",
-      "description": "中区导航时在仪表底部绘制当前道路或即将进入的道路，基于 99.1.5。",
+      "description": "中区转向提示移至顶部车型标志位置，基于 99.1.5。",
       "build": "unit",
       "mguHmi": [
         "ID7"
@@ -232,10 +232,10 @@
         "cluster-render": "99.2.1"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.2.7.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.7/robertn_waze_cluster@99.2.7.tgz",
-        "size": 13225687,
-        "sha256": "06ef4f8bf9679ab48b7d69ae9b344d2133da47ba349c0076757014cdde2f3d71"
+        "name": "robertn_waze_cluster@99.2.8.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.8/robertn_waze_cluster@99.2.8.tgz",
+        "size": 13225704,
+        "sha256": "7b01c2f4d84c955150de6e1525ad0437f994c4350eef356fae3ea98920690a59"
       }
     }
   ]
