@@ -219,9 +219,9 @@
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.2.8",
+      "version": "99.2.9",
       "title": "仪表地图（新基线精简整合测试）",
-      "description": "中区转向提示移至顶部车型标志位置，基于 99.1.5。",
+      "description": "精简菜单、右卡补位、全屏车速与挡位、顶部转向提示。",
       "build": "unit",
       "mguHmi": [
         "ID7"
@@ -232,10 +232,10 @@
         "cluster-render": "99.2.1"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.2.8.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.8/robertn_waze_cluster@99.2.8.tgz",
-        "size": 13225704,
-        "sha256": "7b01c2f4d84c955150de6e1525ad0437f994c4350eef356fae3ea98920690a59"
+        "name": "robertn_waze_cluster@99.2.9.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.9/robertn_waze_cluster@99.2.9.tgz",
+        "size": 13234356,
+        "sha256": "bf39208fb28deccb01e87fc96cb1fdbc7ed3e5889b6af3714ac6e11f83cd9ab1"
       }
     }
   ]
