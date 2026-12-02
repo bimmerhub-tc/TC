@@ -219,9 +219,9 @@
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.2.1",
+      "version": "99.2.2",
       "title": "仪表地图（新基线精简整合测试）",
-      "description": "导航卡片异常恢复、后台状态重试、切歌封面及有界异步解码修复。",
+      "description": "精简五行主菜单，更多设置与右卡子页，直接选择卡片比例，右卡设置保存。",
       "build": "unit",
       "mguHmi": [
         "ID7"
@@ -232,10 +232,10 @@
         "cluster-render": "99.2.1"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.2.1.tgz",
-        "size": 13156875,
-        "sha256": "269dec1d2d53513256f1eb2d51bfac27d5c63e751a7a6e9b000affc948f82c00",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.1/robertn_waze_cluster%4099.2.1.tgz"
+        "name": "robertn_waze_cluster@99.2.2.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.2/robertn_waze_cluster@99.2.2.tgz",
+        "size": 13156883,
+        "sha256": "af65fba81ab10ff7188554fa9bea27f4423d456d4263095714810b608c61d2ef"
       }
     }
   ]
