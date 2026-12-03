@@ -219,9 +219,9 @@
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.2.13",
+      "version": "99.2.15",
       "title": "仪表地图（新基线精简整合测试）",
-      "description": "恢复 99.2.9 程序及菜单，撤回 Cockpit 右卡集成。",
+      "description": "BC 键切换音乐、行程及胎压右卡。",
       "build": "unit",
       "mguHmi": [
         "ID7"
@@ -232,10 +232,10 @@
         "cluster-render": "99.2.1"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.2.13.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.13/robertn_waze_cluster@99.2.13.tgz",
-        "size": 13234367,
-        "sha256": "3778ed7f0a6112b8e2dfc22abb586a1bd8181581df98d4a2878d5afa25fbf715"
+        "name": "robertn_waze_cluster@99.2.15.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.15/robertn_waze_cluster@99.2.15.tgz",
+        "size": 15715537,
+        "sha256": "52f94936980b02517a256574b1b178e92031b02d4f3f27f3ff1b788189eccf77"
       }
     },
     {
