@@ -237,6 +237,26 @@
         "size": 13234356,
         "sha256": "bf39208fb28deccb01e87fc96cb1fdbc7ed3e5889b6af3714ac6e11f83cd9ab1"
       }
+    },
+    {
+      "id": "apex_dash",
+      "kind": "app",
+      "version": "1.2.0",
+      "title": "E39 M5 Cluster (Marko DEV)",
+      "description": "Marko DEV 的 E39 M5 数字仪表，含日间、夜间主题及启动扫针。",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "cluster-render": "99.2.1"
+      },
+      "artifact": {
+        "name": "apex_dash@1.2.0.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/e39-m5-1.2.0/apex_dash@1.2.0.tgz",
+        "size": 1115383,
+        "sha256": "a6ab14c8ce54144e4a895beb0270165c90182c34a438c89ea8c6bce3e247e9ab"
+      }
     }
   ]
 }
