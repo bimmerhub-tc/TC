@@ -219,9 +219,9 @@
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.2.12",
+      "version": "99.2.13",
       "title": "仪表地图（新基线精简整合测试）",
-      "description": "Cockpit 右侧信息卡，延后加载右卡绘制模块，已通过模拟启动测试，待实车验证。",
+      "description": "恢复 99.2.9 程序及菜单，撤回 Cockpit 右卡集成。",
       "build": "unit",
       "mguHmi": [
         "ID7"
@@ -232,10 +232,10 @@
         "cluster-render": "99.2.1"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.2.12.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.12/robertn_waze_cluster@99.2.12.tgz",
-        "size": 15711639,
-        "sha256": "a966a0a1ebe0adbf39701257f10d9aef0a1322142ac2544ff88bc5f06489eeca"
+        "name": "robertn_waze_cluster@99.2.13.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.13/robertn_waze_cluster@99.2.13.tgz",
+        "size": 13234367,
+        "sha256": "3778ed7f0a6112b8e2dfc22abb586a1bd8181581df98d4a2878d5afa25fbf715"
       }
     },
     {
