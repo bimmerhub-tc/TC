@@ -219,9 +219,9 @@
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.2.10",
+      "version": "99.2.11",
       "title": "仪表地图（新基线精简整合测试）",
-      "description": "Cockpit 右侧信息卡，主菜单一键开关。",
+      "description": "Cockpit 右侧信息卡，修复车机安装时翻译模块路径错误。",
       "build": "unit",
       "mguHmi": [
         "ID7"
@@ -232,10 +232,10 @@
         "cluster-render": "99.2.1"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.2.10.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.10/robertn_waze_cluster@99.2.10.tgz",
-        "size": 15711623,
-        "sha256": "8ae60197837609b497808d1b5904be76ac4c449bfc6d34757b9bdc6e7a2d1976"
+        "name": "robertn_waze_cluster@99.2.11.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.11/robertn_waze_cluster@99.2.11.tgz",
+        "size": 15711628,
+        "sha256": "ba463a0748119edf8d1145ac12d39852c8370a7ec7242a835c38dea829a04a4a"
       }
     },
     {
