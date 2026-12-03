@@ -219,9 +219,9 @@
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.2.9",
+      "version": "99.2.10",
       "title": "仪表地图（新基线精简整合测试）",
-      "description": "精简菜单、右卡补位、全屏车速与挡位、顶部转向提示。",
+      "description": "Cockpit 右侧信息卡，主菜单一键开关。",
       "build": "unit",
       "mguHmi": [
         "ID7"
@@ -232,10 +232,10 @@
         "cluster-render": "99.2.1"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.2.9.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.9/robertn_waze_cluster@99.2.9.tgz",
-        "size": 13234356,
-        "sha256": "bf39208fb28deccb01e87fc96cb1fdbc7ed3e5889b6af3714ac6e11f83cd9ab1"
+        "name": "robertn_waze_cluster@99.2.10.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.10/robertn_waze_cluster@99.2.10.tgz",
+        "size": 15711623,
+        "sha256": "8ae60197837609b497808d1b5904be76ac4c449bfc6d34757b9bdc6e7a2d1976"
       }
     },
     {
