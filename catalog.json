@@ -239,44 +239,51 @@
       }
     },
     {
-      "id": "apex_dash",
+      "id": "bimmerhub_camprobe",
       "kind": "app",
-      "version": "1.2.0",
-      "title": "E39 M5 Cluster (Marko DEV)",
-      "description": "Marko DEV 的 E39 M5 数字仪表，含日间、夜间主题及启动扫针。",
+      "version": "0.2.0",
+      "title": "中控侧摄实时测试（3/4）",
+      "uninstallable": true,
       "mguHmi": [
         "ID7"
       ],
-      "uninstallable": true,
       "requires": {
-        "cluster-render": "99.2.1"
+        "bimmerhub-cam34": "0.2.0",
+        "mgu-render": "0.6.10"
       },
       "artifact": {
-        "name": "apex_dash@1.2.0.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/e39-m5-1.2.0/apex_dash@1.2.0.tgz",
-        "size": 1115383,
-        "sha256": "a6ab14c8ce54144e4a895beb0270165c90182c34a438c89ea8c6bce3e247e9ab"
-      }
+        "name": "bimmerhub_camprobe@0.2.0.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/cid-camera34-live-v0.2.0/bimmerhub_camprobe%400.2.0.tgz",
+        "size": 805815,
+        "sha256": "4babde57bd4a812f58aba58c05ff30f42027eca717f25b191a40dc8e415f1632"
+      },
+      "icon": "https://github.com/bimmerhub-tc/TC/releases/download/cid-camera34-live-v0.2.0/cam34.png",
+      "iconSha256": "42347ce4e45a542971ae843545eada030e5ea6ef6ce14cccd43330d33ced403f",
+      "mguNeeds": [
+        "renderer"
+      ],
+      "description": "iDrive 7 驻车预览：App 内手动切 3 左侧、4 右侧，显示实时画面。实车兼容待验证。"
     },
     {
-      "version": "0.1.1",
+      "id": "bimmerhub-cam34",
+      "kind": "tool",
+      "version": "0.2.0",
+      "title": "中控侧摄实时测试 · 接收工具",
+      "uninstallable": true,
       "mguHmi": [
         "ID7"
       ],
       "requires": {
-        "mgu-render": "0.6.26"
+        "mgu-deploy": "0.7.0"
       },
-      "description": "前台手动选择左、右模拟图或收起",
-      "title": "中控侧视（手动演示）",
       "artifact": {
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/cid-sideview-v0.1.0/cid_sideview_demo%400.1.1.tgz",
-        "size": 730330,
-        "sha256": "38a8eea1507204700bc22d05f7904a72546eba0b76cdaa3b7b1f7b7d976fb33d",
-        "name": "cid_sideview_demo@0.1.1.tgz"
+        "name": "bimmerhub-cam34@0.2.0.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/cid-camera34-live-v0.2.0/bimmerhub-cam34%400.2.0.tgz",
+        "size": 312331,
+        "sha256": "3040f396afd7bccbb7d17b8a74dd246bba8dd76ea7f8a885440c264b06ffcdf6"
       },
-      "id": "cid_sideview_demo",
-      "kind": "app",
-      "uninstallable": true
+      "optional": true,
+      "description": "供 3/4 测试 App 使用的独立解码器。不会输出到仪表。"
     }
   ]
 }
