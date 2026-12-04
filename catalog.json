@@ -234,7 +234,7 @@
       "artifact": {
         "sha256": "126463f90f50d508340c525bd681c44032cffe4d8849a072e1fd3ebda723cde6",
         "name": "robertn_waze_cluster@99.2.23.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/untagged-1fae54d229b19205a5d0/robertn_waze_cluster%4099.2.23.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.23/robertn_waze_cluster%4099.2.23.tgz",
         "size": 15731067
       }
     },
