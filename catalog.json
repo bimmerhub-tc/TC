@@ -177,9 +177,15 @@
     {
       "id": "waze-on-cluster",
       "kind": "tool",
-      "version": "99.1.6",
       "title": "仪表地图服务（原作者新基线）",
-      "description": "1312x576配套测试版",
+      "description": "Runs the cluster map in the background. It is installed with the Maps on cluster app, which you use to control it.",
+      "version": "0.14.21",
+      "artifact": {
+        "name": "waze-on-cluster@0.14.21.tgz",
+        "size": 481741,
+        "sha256": "905fbda3a2e8cc49f2988ed69372c40c28f3fde3ffb0dc9152b5ff0646b3fce7",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.1.5/waze-on-cluster%400.14.21.tgz"
+      },
       "requires": {
         "mgu-deploy": "0.7.17",
         "cluster-render": "0.5.3"
@@ -188,19 +194,143 @@
         "ID7"
       ],
       "uninstallable": true,
-      "artifact": {
-        "name": "waze-on-cluster@99.1.6.tgz",
-        "size": 482981,
-        "sha256": "5ba862450ca327a9226b24f874ec8ffd8a4f277ccf006bf13ab7549796a2b491",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.1.6/waze-on-cluster%4099.1.6.tgz"
+      "texts": {
+        "ar": {
+          "title": "الخرائط على لوحة العدادات",
+          "description": "يشغّل خريطة لوحة العدادات في الخلفية. يُثبَّت مع تطبيق الخرائط على لوحة العدادات، ومنه تتحكم به."
+        },
+        "cs": {
+          "title": "Mapy na přístrojovém štítu",
+          "description": "Na pozadí spouští mapu na přístrojovém štítu. Instaluje se s aplikací Mapy na přístrojovém štítu, ve které ho ovládáte."
+        },
+        "da": {
+          "title": "Kort i instrumentpanelet",
+          "description": "Kører kortet i instrumentpanelet i baggrunden. Det installeres sammen med appen Kort i instrumentpanelet, som du styrer det fra."
+        },
+        "de": {
+          "title": "Karten im Kombiinstrument",
+          "description": "Betreibt die Karte im Kombiinstrument im Hintergrund. Wird mit der App Karten im Kombiinstrument installiert, über die Sie es steuern."
+        },
+        "el": {
+          "title": "Χάρτες στα όργανα",
+          "description": "Εκτελεί στο παρασκήνιο τον χάρτη στα όργανα. Εγκαθίσταται μαζί με την εφαρμογή Χάρτες στα όργανα, από την οποία το ελέγχετε."
+        },
+        "es-US": {
+          "title": "Mapas en el tablero",
+          "description": "Ejecuta en segundo plano el mapa en el tablero. Se instala con la aplicación Mapas en el tablero, desde la que lo controlas."
+        },
+        "es": {
+          "title": "Mapas en el cuadro",
+          "description": "Ejecuta en segundo plano el mapa en el cuadro. Se instala con la app Mapas en el cuadro, desde la que lo controlas."
+        },
+        "fi": {
+          "title": "Kartat mittaristossa",
+          "description": "Ajaa mittariston karttaa taustalla. Asentuu Kartat mittaristossa -sovelluksen mukana, ja sitä ohjataan sovelluksesta."
+        },
+        "fr-CA": {
+          "title": "Cartes au combiné",
+          "description": "Fait fonctionner en arrière-plan la carte au combiné. Installé avec l'application Cartes au combiné, depuis laquelle vous le contrôlez."
+        },
+        "fr": {
+          "title": "Cartes au combiné",
+          "description": "Fait fonctionner en arrière-plan la carte au combiné. Installé avec l'app Cartes au combiné, depuis laquelle vous le contrôlez."
+        },
+        "he": {
+          "title": "מפות בלוח המחוונים",
+          "description": "מפעיל ברקע את המפה בלוח המחוונים. מותקן יחד עם האפליקציה מפות בלוח המחוונים, שממנה שולטים בו."
+        },
+        "hu": {
+          "title": "Térkép a műszerfalon",
+          "description": "A háttérben futtatja a műszerfal térképét. A Térkép a műszerfalon alkalmazással együtt települ, abból vezérelhető."
+        },
+        "id": {
+          "title": "Peta di panel instrumen",
+          "description": "Menjalankan peta di panel instrumen di latar belakang. Terpasang bersama aplikasi Peta di panel instrumen, tempat Anda mengendalikannya."
+        },
+        "it": {
+          "title": "Mappe sul quadro",
+          "description": "Esegue in background la mappa sul quadro. Si installa con l'app Mappe sul quadro, da cui lo controlli."
+        },
+        "ja": {
+          "title": "地図 メーター表示",
+          "description": "メーターの地図をバックグラウンドで動かします。地図 メーター表示アプリと一緒にインストールされ、アプリから操作します。"
+        },
+        "ko": {
+          "title": "지도 계기판 표시",
+          "description": "계기판 지도를 백그라운드에서 실행합니다. 지도 계기판 표시 앱과 함께 설치되며, 앱에서 제어합니다."
+        },
+        "nb": {
+          "title": "Kart i instrumentpanelet",
+          "description": "Kjører kartet i instrumentpanelet i bakgrunnen. Installeres sammen med appen Kart i instrumentpanelet, som du styrer det fra."
+        },
+        "nl": {
+          "title": "Kaarten in instrumentpaneel",
+          "description": "Laat de kaart in het instrumentpaneel op de achtergrond draaien. Wordt geïnstalleerd met de app Kaarten in instrumentpaneel, waarmee je het bedient."
+        },
+        "pl": {
+          "title": "Mapy na zegarach",
+          "description": "Obsługuje w tle mapę na zegarach. Instaluje się razem z aplikacją Mapy na zegarach, z której nim sterujesz."
+        },
+        "pt-BR": {
+          "title": "Mapas no painel",
+          "description": "Executa em segundo plano o mapa no painel. É instalado com o app Mapas no painel, de onde você o controla."
+        },
+        "pt": {
+          "title": "Mapas no quadrante",
+          "description": "Executa em segundo plano o mapa no quadrante. É instalado com a app Mapas no quadrante, a partir da qual o controla."
+        },
+        "ro": {
+          "title": "Hărți pe bord",
+          "description": "Rulează în fundal harta de pe bord. Se instalează odată cu aplicația Hărți pe bord, din care îl controlați."
+        },
+        "ru": {
+          "title": "Карты на приборах",
+          "description": "Работает в фоне и выводит карту на приборы. Устанавливается вместе с приложением Карты на приборах, через которое им и управляют."
+        },
+        "sk": {
+          "title": "Mapy na prístrojovke",
+          "description": "Na pozadí spúšťa mapu na prístrojovke. Inštaluje sa s aplikáciou Mapy na prístrojovke, v ktorej ho ovládate."
+        },
+        "sl": {
+          "title": "Zemljevidi na armaturi",
+          "description": "V ozadju poganja zemljevid na armaturi. Namesti se skupaj z aplikacijo Zemljevidi na armaturi, v kateri ga upravljate."
+        },
+        "sv": {
+          "title": "Kartor i kombiinstrumentet",
+          "description": "Kör kartan i kombiinstrumentet i bakgrunden. Installeras med appen Kartor i kombiinstrumentet, som du styr den från."
+        },
+        "th": {
+          "title": "แผนที่บนหน้าปัด",
+          "description": "ทำงานเบื้องหลังเพื่อแสดงแผนที่บนหน้าปัด ติดตั้งมาพร้อมแอป แผนที่บนหน้าปัด ซึ่งใช้ควบคุมการทำงาน"
+        },
+        "tr": {
+          "title": "Haritalar göstergede",
+          "description": "Gösterge haritasını arka planda çalıştırır. Haritalar göstergede uygulamasıyla birlikte kurulur ve o uygulamadan kontrol edilir."
+        },
+        "uk": {
+          "title": "Карти на приладах",
+          "description": "Працює у фоні й виводить карту на прилади. Встановлюється разом із застосунком Карти на приладах, через який ним і керують."
+        },
+        "vi": {
+          "title": "Bản đồ trên bảng đồng hồ",
+          "description": "Chạy bản đồ trên bảng đồng hồ ở chế độ nền. Được cài cùng ứng dụng Bản đồ trên bảng đồng hồ, nơi bạn điều khiển nó."
+        },
+        "zh-CN": {
+          "title": "地图仪表盘显示",
+          "description": "在后台运行仪表盘地图。随“地图仪表盘显示”应用一起安装，在应用中进行控制。"
+        },
+        "zh-TW": {
+          "title": "地圖儀表板顯示",
+          "description": "在背景執行儀表板地圖。隨「地圖儀表板顯示」App 一起安裝，並在 App 中控制。"
+        }
       }
     },
     {
       "id": "cluster-render",
       "kind": "tool",
-      "version": "99.2.1",
       "title": "仪表渲染器（原作者新基线）",
-      "description": "全屏裁剪着色器不可用时拒绝宿主，避免退回未裁剪矩形。",
+      "description": "全屏托管地图mode1 SDF裁剪；普通模式不变。",
+      "version": "99.1.5",
       "requires": {
         "mgu-deploy": "0.4.0"
       },
@@ -210,32 +340,32 @@
       ],
       "uninstallable": true,
       "artifact": {
-        "name": "cluster-render@99.2.1.tgz",
-        "size": 1295824,
-        "sha256": "5aafe238ed24906b3b3ca5671d4aa483d5ab3ad3fb69b5cce691e1770cdefe00",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.1/cluster-render%4099.2.1.tgz"
+        "name": "cluster-render@99.1.5.tgz",
+        "size": 1295282,
+        "sha256": "1ed9df723f6a8aca6a7fb1c3f186a6d8a2f0c7600be25c75989d6f1cee8c50ca",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.1.5/cluster-render%4099.1.5.tgz"
       }
     },
     {
       "id": "robertn_waze_cluster",
       "kind": "app",
-      "version": "99.2.15",
+      "version": "99.1.5",
       "title": "仪表地图（新基线精简整合测试）",
-      "description": "BC 键切换音乐、行程及胎压右卡。",
+      "description": "全屏预留原厂LOGO区域；原厂currentRoad写入测试，无自绘路名图层。",
       "build": "unit",
       "mguHmi": [
         "ID7"
       ],
       "uninstallable": true,
       "requires": {
-        "waze-on-cluster": "99.1.6",
-        "cluster-render": "99.2.1"
+        "waze-on-cluster": "0.14.19",
+        "cluster-render": "99.1.5"
       },
       "artifact": {
-        "name": "robertn_waze_cluster@99.2.15.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.15/robertn_waze_cluster@99.2.15.tgz",
-        "size": 15715537,
-        "sha256": "52f94936980b02517a256574b1b178e92031b02d4f3f27f3ff1b788189eccf77"
+        "name": "robertn_waze_cluster@99.1.5.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.1.5/robertn_waze_cluster%4099.1.5.tgz",
+        "size": 13126644,
+        "sha256": "b76e350f60c74181a53e485584cfe72d58cbe84b91a680679572085ae011acd2"
       }
     },
     {
