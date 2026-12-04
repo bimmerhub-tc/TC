@@ -217,28 +217,6 @@
       }
     },
     {
-      "id": "robertn_waze_cluster",
-      "kind": "app",
-      "version": "99.2.23",
-      "title": "仪表地图（新基线精简整合测试）",
-      "description": "BC 键切换音乐、行程及胎压右卡。",
-      "build": "unit",
-      "mguHmi": [
-        "ID7"
-      ],
-      "uninstallable": true,
-      "requires": {
-        "waze-on-cluster": "99.1.6",
-        "cluster-render": "99.2.1"
-      },
-      "artifact": {
-        "sha256": "126463f90f50d508340c525bd681c44032cffe4d8849a072e1fd3ebda723cde6",
-        "name": "robertn_waze_cluster@99.2.23.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/99.2.23/robertn_waze_cluster%4099.2.23.tgz",
-        "size": 15731067
-      }
-    },
-    {
       "id": "bimmerhub_camprobe",
       "kind": "app",
       "version": "0.2.0",
