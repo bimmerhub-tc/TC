@@ -369,35 +369,35 @@
       }
     },
     {
-      "id": "bimmerhub_camprobe",
+      "id": "bimmerhub_camzero",
       "kind": "app",
-      "version": "0.2.1",
-      "title": "中控侧摄实时测试（3/4）· 挡位兼容",
+      "version": "0.2.7",
+      "title": "CID Side View 中控侧摄测试",
       "uninstallable": true,
       "mguHmi": [
         "ID7"
       ],
       "requires": {
-        "bimmerhub-cam34": "0.2.0",
+        "bimmerhub-cam34": "0.2.1",
         "mgu-render": "0.6.10"
       },
       "artifact": {
-        "name": "bimmerhub_camprobe@0.2.1.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/cid-camera34-live-v0.2.1/bimmerhub_camprobe%400.2.1.tgz",
-        "size": 805108,
-        "sha256": "5b8f230a79872fd78da7ea3d2d1a6b9aa4f23fee9a450205650b895f1dcfb211"
+        "name": "bimmerhub_camzero@0.2.7.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/cid-sideview-v0.2.7/bimmerhub_camzero%400.2.7.tgz",
+        "size": 798448,
+        "sha256": "eb8b30c2e3e06cb7b3ee87188cd6e050911715f77c5f2aa575e93f3e603db7f7"
       },
-      "icon": "https://github.com/bimmerhub-tc/TC/releases/download/cid-camera34-live-v0.2.0/cam34.png",
+      "icon": "https://github.com/bimmerhub-tc/TC/releases/download/cid-sideview-v0.2.7/cam34.png",
       "iconSha256": "42347ce4e45a542971ae843545eada030e5ea6ef6ce14cccd43330d33ced403f",
       "mguNeeds": [
         "renderer"
       ],
-      "description": "iDrive 7 驻车兼容测试版：不再主动读取挡位，只接收通知。App 内手动切 3 左侧、4 右侧；无近期 P 挡通知或有效车速不启动。实车安装及画面待验证。"
+      "description": "基于 Side View 的左右侧摄请求，仅在停车时手动预览 3／4。原版 Side View 与 Waze 不受影响。"
     },
     {
       "id": "bimmerhub-cam34",
       "kind": "tool",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "title": "中控侧摄实时测试 · 接收工具",
       "uninstallable": true,
       "mguHmi": [
@@ -407,13 +407,13 @@
         "mgu-deploy": "0.7.0"
       },
       "artifact": {
-        "name": "bimmerhub-cam34@0.2.0.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/cid-camera34-live-v0.2.0/bimmerhub-cam34%400.2.0.tgz",
-        "size": 312331,
-        "sha256": "3040f396afd7bccbb7d17b8a74dd246bba8dd76ea7f8a885440c264b06ffcdf6"
+        "name": "bimmerhub-cam34@0.2.1.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/cid-sideview-v0.2.7/bimmerhub-cam34%400.2.1.tgz",
+        "size": 304752,
+        "sha256": "22eb9d1098204cd328bda9753486c983876ddb176e17932204fa98f825207c78"
       },
       "optional": true,
-      "description": "供 3/4 测试 App 使用的独立解码器。不会输出到仪表。"
+      "description": "供 CID Side View 使用的独立摄像接收工具。不会输出到仪表。"
     }
   ]
 }
