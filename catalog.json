@@ -241,8 +241,8 @@
     {
       "id": "bimmerhub_camprobe",
       "kind": "app",
-      "version": "0.2.0",
-      "title": "中控侧摄实时测试（3/4）",
+      "version": "0.2.1",
+      "title": "中控侧摄实时测试（3/4）· 挡位兼容",
       "uninstallable": true,
       "mguHmi": [
         "ID7"
@@ -252,17 +252,17 @@
         "mgu-render": "0.6.10"
       },
       "artifact": {
-        "name": "bimmerhub_camprobe@0.2.0.tgz",
-        "url": "https://github.com/bimmerhub-tc/TC/releases/download/cid-camera34-live-v0.2.0/bimmerhub_camprobe%400.2.0.tgz",
-        "size": 805815,
-        "sha256": "4babde57bd4a812f58aba58c05ff30f42027eca717f25b191a40dc8e415f1632"
+        "name": "bimmerhub_camprobe@0.2.1.tgz",
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/cid-camera34-live-v0.2.1/bimmerhub_camprobe%400.2.1.tgz",
+        "size": 805108,
+        "sha256": "5b8f230a79872fd78da7ea3d2d1a6b9aa4f23fee9a450205650b895f1dcfb211"
       },
       "icon": "https://github.com/bimmerhub-tc/TC/releases/download/cid-camera34-live-v0.2.0/cam34.png",
       "iconSha256": "42347ce4e45a542971ae843545eada030e5ea6ef6ce14cccd43330d33ced403f",
       "mguNeeds": [
         "renderer"
       ],
-      "description": "iDrive 7 驻车预览：App 内手动切 3 左侧、4 右侧，显示实时画面。实车兼容待验证。"
+      "description": "iDrive 7 驻车兼容测试版：不再主动读取挡位，只接收通知。App 内手动切 3 左侧、4 右侧；无近期 P 挡通知或有效车速不启动。实车安装及画面待验证。"
     },
     {
       "id": "bimmerhub-cam34",
