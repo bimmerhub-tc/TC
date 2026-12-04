@@ -257,6 +257,26 @@
         "size": 1115383,
         "sha256": "a6ab14c8ce54144e4a895beb0270165c90182c34a438c89ea8c6bce3e247e9ab"
       }
+    },
+    {
+      "version": "0.1.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "mgu-render": "0.6.26"
+      },
+      "description": "前台手动选择左、右模拟图或收起",
+      "title": "中控侧视（手动演示）",
+      "artifact": {
+        "url": "https://github.com/bimmerhub-tc/TC/releases/download/cid-sideview-v0.1.0/cid_sideview_demo%400.1.1.tgz",
+        "size": 730330,
+        "sha256": "38a8eea1507204700bc22d05f7904a72546eba0b76cdaa3b7b1f7b7d976fb33d",
+        "name": "cid_sideview_demo@0.1.1.tgz"
+      },
+      "id": "cid_sideview_demo",
+      "kind": "app",
+      "uninstallable": true
     }
   ]
 }
